@@ -1,0 +1,185 @@
+{
+  "source_file": "Q1_results.csv",
+  "rows": 132,
+  "levels": {
+    "hour": 80,
+    "month": 48,
+    "airport": 4
+  },
+  "scheduled_departures": 1103642,
+  "cancelled_flights": 13716,
+  "delay_denominator": 1089926,
+  "delayed_15plus_flights": 261197,
+  "monthly_extremes": [
+    {
+      "airport": "ATL",
+      "metric": "departure_delay_15plus_rate_pct",
+      "peak_month": 6,
+      "peak_pct": 35.09,
+      "minimum_month": 9,
+      "minimum_pct": 13.32
+    },
+    {
+      "airport": "ATL",
+      "metric": "cancellation_rate_pct",
+      "peak_month": 1,
+      "peak_pct": 5.23,
+      "minimum_month": 9,
+      "minimum_pct": 0.07
+    },
+    {
+      "airport": "DEN",
+      "metric": "departure_delay_15plus_rate_pct",
+      "peak_month": 7,
+      "peak_pct": 35.75,
+      "minimum_month": 11,
+      "minimum_pct": 16.91
+    },
+    {
+      "airport": "DEN",
+      "metric": "cancellation_rate_pct",
+      "peak_month": 7,
+      "peak_pct": 1.48,
+      "minimum_month": 9,
+      "minimum_pct": 0.12
+    },
+    {
+      "airport": "ORD",
+      "metric": "departure_delay_15plus_rate_pct",
+      "peak_month": 7,
+      "peak_pct": 35.46,
+      "minimum_month": 4,
+      "minimum_pct": 18.04
+    },
+    {
+      "airport": "ORD",
+      "metric": "cancellation_rate_pct",
+      "peak_month": 11,
+      "peak_pct": 5.59,
+      "minimum_month": 10,
+      "minimum_pct": 0.23
+    },
+    {
+      "airport": "SFO",
+      "metric": "departure_delay_15plus_rate_pct",
+      "peak_month": 12,
+      "peak_pct": 25.31,
+      "minimum_month": 4,
+      "minimum_pct": 13.66
+    },
+    {
+      "airport": "SFO",
+      "metric": "cancellation_rate_pct",
+      "peak_month": 11,
+      "peak_pct": 1.86,
+      "minimum_month": 4,
+      "minimum_pct": 0.25
+    }
+  ],
+  "hour_windows": [
+    {
+      "airport": "ATL",
+      "local_hour_window": "06-09",
+      "scheduled_departures": 68556,
+      "delay_denominator": 67685,
+      "delayed_15plus_flights": 8859,
+      "delay_rate_pct": 13.088572061756667
+    },
+    {
+      "airport": "ATL",
+      "local_hour_window": "16-21",
+      "scheduled_departures": 107485,
+      "delay_denominator": 105738,
+      "delayed_15plus_flights": 32797,
+      "delay_rate_pct": 31.017231269742194
+    },
+    {
+      "airport": "DEN",
+      "local_hour_window": "06-09",
+      "scheduled_departures": 66801,
+      "delay_denominator": 66444,
+      "delayed_15plus_flights": 7937,
+      "delay_rate_pct": 11.94539762807778
+    },
+    {
+      "airport": "DEN",
+      "local_hour_window": "16-21",
+      "scheduled_departures": 115418,
+      "delay_denominator": 114286,
+      "delayed_15plus_flights": 42023,
+      "delay_rate_pct": 36.770033074917315
+    },
+    {
+      "airport": "ORD",
+      "local_hour_window": "06-09",
+      "scheduled_departures": 84498,
+      "delay_denominator": 83552,
+      "delayed_15plus_flights": 11713,
+      "delay_rate_pct": 14.018814630409805
+    },
+    {
+      "airport": "ORD",
+      "local_hour_window": "16-21",
+      "scheduled_departures": 115614,
+      "delay_denominator": 112885,
+      "delayed_15plus_flights": 38960,
+      "delay_rate_pct": 34.51299995570714
+    },
+    {
+      "airport": "SFO",
+      "local_hour_window": "06-09",
+      "scheduled_departures": 38648,
+      "delay_denominator": 38405,
+      "delayed_15plus_flights": 3968,
+      "delay_rate_pct": 10.331988022392917
+    },
+    {
+      "airport": "SFO",
+      "local_hour_window": "16-21",
+      "scheduled_departures": 40982,
+      "delay_denominator": 40595,
+      "delayed_15plus_flights": 8616,
+      "delay_rate_pct": 21.224288705505604
+    },
+    {
+      "airport": "ALL",
+      "local_hour_window": "06-09",
+      "scheduled_departures": 258503,
+      "delay_denominator": 256086,
+      "delayed_15plus_flights": 32477,
+      "delay_rate_pct": 12.68206774286763
+    },
+    {
+      "airport": "ALL",
+      "local_hour_window": "16-21",
+      "scheduled_departures": 379499,
+      "delay_denominator": 373504,
+      "delayed_15plus_flights": 122396,
+      "delay_rate_pct": 32.76966244002742
+    }
+  ],
+  "low_sample_hour_groups": [
+    {
+      "airport": "ORD",
+      "hour": 0,
+      "delay_denominator": 110,
+      "delay_rate_pct": 41.82,
+      "scheduled_departures": 122
+    },
+    {
+      "airport": "ORD",
+      "hour": 23,
+      "delay_denominator": 76,
+      "delay_rate_pct": 63.16,
+      "scheduled_departures": 114
+    },
+    {
+      "airport": "SFO",
+      "hour": 1,
+      "delay_denominator": 1,
+      "delay_rate_pct": 100.0,
+      "scheduled_departures": 1
+    }
+  ],
+  "validation": "All grouping levels reconcile to the airport totals; count identities and exported percentages pass; all monthly groups present."
+}

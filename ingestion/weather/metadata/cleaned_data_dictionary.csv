@@ -1,0 +1,27 @@
+clean_column,database_type,unit,meaning,source_or_derivation,rule
+airport_iata,text,none,Normalized airport IATA code,upper(trim(raw airport_iata)),Not null; part of UTC primary key
+timestamp_utc,timestamp with time zone,UTC,Unambiguous source hour,Source timestamp interpreted explicitly as UTC,Not null; part of UTC primary key
+temperature_2m_c,double precision,°C,Air temperature at 2 m,raw JSON hourly.temperature_2m,NULL retained if source is NULL; no imputation/rounding/clipping
+relative_humidity_2m_pct,double precision,%,Relative humidity at 2 m,raw JSON hourly.relative_humidity_2m,NULL retained if source is NULL; no imputation/rounding/clipping
+dew_point_2m_c,double precision,°C,Dew point at 2 m,raw JSON hourly.dew_point_2m,NULL retained if source is NULL; no imputation/rounding/clipping
+precipitation_mm,double precision,mm,Total precipitation during preceding hour,raw JSON hourly.precipitation,NULL retained if source is NULL; no imputation/rounding/clipping
+rain_mm,double precision,mm,Liquid rain during preceding hour,raw JSON hourly.rain,NULL retained if source is NULL; no imputation/rounding/clipping
+snowfall_cm,double precision,cm,Snowfall during preceding hour,raw JSON hourly.snowfall,NULL retained if source is NULL; no imputation/rounding/clipping
+weather_code,smallint,WMO code,WMO weather interpretation code,raw JSON hourly.weather_code,NULL retained if source is NULL; no imputation/rounding/clipping
+cloud_cover_pct,double precision,%,Total cloud cover,raw JSON hourly.cloud_cover,NULL retained if source is NULL; no imputation/rounding/clipping
+cloud_cover_low_pct,double precision,%,Low-level cloud cover,raw JSON hourly.cloud_cover_low,NULL retained if source is NULL; no imputation/rounding/clipping
+pressure_msl_hpa,double precision,hPa,Mean sea-level pressure,raw JSON hourly.pressure_msl,NULL retained if source is NULL; no imputation/rounding/clipping
+surface_pressure_hpa,double precision,hPa,Surface pressure,raw JSON hourly.surface_pressure,NULL retained if source is NULL; no imputation/rounding/clipping
+wind_speed_10m_ms,double precision,m/s,Wind speed at 10 m,raw JSON hourly.wind_speed_10m,NULL retained if source is NULL; no imputation/rounding/clipping
+wind_direction_10m_deg,double precision,degrees,Wind direction at 10 m,raw JSON hourly.wind_direction_10m,NULL retained if source is NULL; no imputation/rounding/clipping
+wind_gusts_10m_ms,double precision,m/s,Wind gusts at 10 m,raw JSON hourly.wind_gusts_10m,NULL retained if source is NULL; no imputation/rounding/clipping
+scope,text,none,primary_2025_utc or boundary_2026_utc,acquisition manifest,Not null; provenance
+source_file,text,relative path,Original JSON file within this package,acquisition manifest,Not null; source-row lineage
+source_row,bigint,1-based row number,Index into each original hourly array,original JSON array index + 1,Not null; source-row lineage
+timezone_name,text,IANA timezone,"Airport timezone, including daylight saving rules",config.json / explicit project mapping,Do not assume fixed UTC offset
+timestamp_local_iso,text (ISO 8601),local time with offset,Airport local clock with explicit offset,PostgreSQL timezone conversion,Presentation attribute; UTC remains unique key
+local_date,date,local calendar date,Local date used to select 2025,timestamp_utc AT TIME ZONE timezone_name,CSV format YYYY-MM-DD
+local_month,smallint,1-12,Month for local-calendar grouping,PostgreSQL extract(month),Do not substitute UTC month
+local_hour,smallint,0-23,Local hour of day for time-of-day grouping,PostgreSQL extract(hour),Repeated autumn hour is valid
+utc_offset_seconds,integer,seconds,Actual local minus UTC offset at that instant,PostgreSQL timezone conversion,Varies with DST
+

@@ -1,0 +1,28 @@
+{
+  "project": "CMU 95-815 Team 06 - Weather Dataset",
+  "owner": "Yitong Wu",
+  "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+  "model": "era5",
+  "start_date": "2025-01-01",
+  "end_date": "2025-12-31",
+  "boundary_date": "2026-01-01",
+  "timezone": "GMT",
+  "timeformat": "iso8601",
+  "temperature_unit": "celsius",
+  "wind_speed_unit": "ms",
+  "precipitation_unit": "mm",
+  "cell_selection": "land",
+  "coordinate_source": "Team06 Milestone 2 document: https://docs.google.com/document/d/1CeOMLbnrQkQZewJ4CijvxzTKb0r7ZyIItCNF9Y45ETA/edit",
+  "airports": [
+    {"iata": "ATL", "latitude": 33.636700, "longitude": -84.428101, "timezone": "America/New_York"},
+    {"iata": "DEN", "latitude": 39.860027, "longitude": -104.673792, "timezone": "America/Denver"},
+    {"iata": "ORD", "latitude": 41.978600, "longitude": -87.904800, "timezone": "America/Chicago"},
+    {"iata": "SFO", "latitude": 37.619806, "longitude": -122.374821, "timezone": "America/Los_Angeles"}
+  ],
+  "hourly_variables": [
+    "temperature_2m", "relative_humidity_2m", "dew_point_2m",
+    "precipitation", "rain", "snowfall", "weather_code", "cloud_cover", "cloud_cover_low",
+    "pressure_msl", "surface_pressure", "wind_speed_10m", "wind_direction_10m", "wind_gusts_10m"
+  ]
+}
+

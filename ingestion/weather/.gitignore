@@ -1,0 +1,11 @@
+# Inputs and outputs are supplied separately.
+raw_json/
+cleaned/
+quality/
+evidence/
+metadata/receipts/
+.local_postgres/
+__pycache__/
+*.pyc
+.env
+

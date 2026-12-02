@@ -1,0 +1,5 @@
+airport,analysis_level,bts_month,scheduled_local_hour,scheduled_departures,cancelled_flights,noncancelled_flights,delay_rate_denominator,delayed_15plus_flights,mean_delay_denominator,missing_delay_flag_count,missing_delay_minutes_count,cancellation_rate_pct,departure_delay_15plus_rate_pct,mean_nonnegative_dep_delay_min,mean_delay_among_15plus_flights_min
+ATL,airport,,,314433,4536,309897,309897,72953,309897,0,0,1.44,23.54,16.89,67.5
+DEN,airport,,,317686,2444,315242,315242,80611,315242,0,0,0.77,25.57,18.63,67.77
+ORD,airport,,,327028,5656,321372,321372,80485,321372,0,0,1.73,25.04,20.5,77.67
+SFO,airport,,,144495,1080,143415,143415,27148,143415,0,0,0.75,18.93,14.25,70.18

@@ -1,0 +1,29 @@
+{
+  "evidence_source": "Validated PostgreSQL query outputs and reconciled summary CSV exports; database queries were not rerun during repository preparation.",
+  "view_export_rows": 8,
+  "view_export_all_found": true,
+  "integrated_flights": 2142858,
+  "cancelled_integrated_flights": 27735,
+  "study_departures": 1103642,
+  "study_arrivals": 1103644,
+  "eligible_study_arrivals": 1103643,
+  "local_arrival_dates_corrected": 5401,
+  "study_arrival_weather_keys_changed": 157,
+  "unresolved_arrivals_retained": 1,
+  "raw_duration_conflicts_in_both_study_cohort": 2,
+  "clean_weather_full_rows": 35136,
+  "clean_weather_local2025_rows": 35040,
+  "weather_values_checked_earlier": 491904,
+  "nonstudy_airport_reference_gap_flights_retained": 19872,
+  "q1_departures_cancelled": 13716,
+  "q1_delay_eligible": 1089926,
+  "q1_departures_delayed15": 261197,
+  "q2_q3_rows": 65,
+  "q2_q3_weather_missing": 0,
+  "current_packaging_checks": "CSV integrity, complete definitions, dependency order and unchanged SQL bodies checked locally; no empty-database restore or live database query executed.",
+  "original_quality_scripts_archived": [
+    "11_validate_weather.sql",
+    "12_check_monthly_coverage.sql",
+    "13_check_airport_references.sql"
+  ]
+}

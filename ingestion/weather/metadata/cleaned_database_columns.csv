@@ -1,0 +1,21 @@
+table_name,column_name,data_type,is_nullable
+hourly,airport_iata,text,NO
+hourly,timestamp_utc,timestamp with time zone,NO
+hourly,temperature_2m_c,double precision,YES
+hourly,relative_humidity_2m_pct,double precision,YES
+hourly,dew_point_2m_c,double precision,YES
+hourly,precipitation_mm,double precision,YES
+hourly,rain_mm,double precision,YES
+hourly,snowfall_cm,double precision,YES
+hourly,weather_code,smallint,YES
+hourly,cloud_cover_pct,double precision,YES
+hourly,cloud_cover_low_pct,double precision,YES
+hourly,pressure_msl_hpa,double precision,YES
+hourly,surface_pressure_hpa,double precision,YES
+hourly,wind_speed_10m_ms,double precision,YES
+hourly,wind_direction_10m_deg,double precision,YES
+hourly,wind_gusts_10m_ms,double precision,YES
+hourly,scope,text,NO
+hourly,source_file,text,NO
+hourly,source_row,bigint,NO
+

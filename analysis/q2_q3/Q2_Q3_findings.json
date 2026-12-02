@@ -1,0 +1,52 @@
+{
+  "validation": "passed",
+  "rows": 65,
+  "scheduled_departures_per_variable": 1103642,
+  "cancelled_departures_per_variable": 13716,
+  "delay_denominator_per_variable": 1089926,
+  "delayed_departures_per_variable": 261197,
+  "matched_airport_hours_per_variable": 28137,
+  "sum_nonnegative_delay_minutes_per_variable": 19739456,
+  "missing_weather_flights_per_variable": 0,
+  "contrasts": [
+    {
+      "variable": "precipitation_mm",
+      "baseline": "0 mm",
+      "comparison": ">2 mm",
+      "delay_baseline_pct": 22.19780895327491,
+      "delay_comparison_pct": 49.598173515981735,
+      "delay_difference_pp": 27.400364562706827,
+      "delay_rate_ratio": 2.2343724833555867,
+      "cancellation_baseline_pct": 0.9377293531021926,
+      "cancellation_comparison_pct": 5.186596242098883,
+      "cancellation_difference_pp": 4.24886688899669,
+      "cancellation_rate_ratio": 5.531016198800438
+    },
+    {
+      "variable": "snowfall_cm",
+      "baseline": "0 cm",
+      "comparison": ">0 cm",
+      "delay_baseline_pct": 23.644737087190567,
+      "delay_comparison_pct": 45.1871988137897,
+      "delay_difference_pp": 21.54246172659913,
+      "delay_rate_ratio": 1.9110890786038668,
+      "cancellation_baseline_pct": 1.10642107366961,
+      "cancellation_comparison_pct": 9.519816647101571,
+      "cancellation_difference_pp": 8.413395573431961,
+      "cancellation_rate_ratio": 8.604153403846226
+    },
+    {
+      "variable": "wind_speed_10m_ms",
+      "baseline": "<3 m/s",
+      "comparison": ">=9 m/s",
+      "delay_baseline_pct": 22.145427907124883,
+      "delay_comparison_pct": 41.98966408268734,
+      "delay_difference_pp": 19.844236175562454,
+      "delay_rate_ratio": 1.8960872762895649,
+      "cancellation_baseline_pct": 0.9947197394083396,
+      "cancellation_comparison_pct": 3.219756173804314,
+      "cancellation_difference_pp": 2.2250364343959745,
+      "cancellation_rate_ratio": 3.236847572482505
+    }
+  ]
+}
