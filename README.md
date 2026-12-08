@@ -6,6 +6,21 @@ metadata**, and **Open-Meteo ERA5 hourly weather** for ATL, DEN, ORD and SFO.
 95-815 Data Engineering, Fall 2026, Section A2, Team 06.
 Team: Donald Taggart, Faith Ajumobi, Samuel McMillan and Yitong Wu.
 
+## Final deliverables
+
+| Material | Location |
+|---|---|
+| Final report, editable source | [Google Doc](https://docs.google.com/document/d/1hc72UfiENSuQ_E2tdFG6NXQIGMOgOFXzCoil_nhyK_U) — submit an 8–10 page PDF to Canvas, excluding references |
+| Final technical video walkthrough | [Pipeline walkthrough](https://drive.google.com/file/d/1uDnxzJzXfylV9dASkl8mI6c0pTJFjaEv/view) |
+| Meeting record | [Original meeting document](https://docs.google.com/document/d/1qPMsIbAI0hITuTOXwzcpMWom0sYcm_xOW6Gk-1WNFCs) |
+| Code, file purposes and execution order | This repository, [UPSTREAM_RUN_ORDER.md](UPSTREAM_RUN_ORDER.md) and the source-folder READMEs |
+
+See [SUBMISSION.md](SUBMISSION.md) for the deliverable checklist and where to find
+the code for each pipeline stage. Include this repository link and the final
+walkthrough link in the submitted report. Google Drive materials retain their
+existing access permissions; teaching-team access must work without requesting
+additional access.
+
 ## Questions
 
 1. How do departure delays and cancellations vary by airport, month and local hour?
@@ -34,8 +49,9 @@ Summary CSVs and SVG charts are included. The plotting scripts also regenerate P
 
 ## Reproduce analyses without a database
 
-Use Python 3.10+ and install the analysis dependencies. Root requirements record
-the versions used for these analyses; ingestion has separate requirements.
+Use Python 3.11+ and install the analysis dependencies. NumPy 2.3.0 requires
+Python 3.11 or newer. Root requirements record the versions used for these
+analyses; ingestion has separate requirements.
 
 ```bash
 python -m pip install -r requirements.txt

@@ -7,7 +7,7 @@ on the bundled summary exports.
 
 | Dataset | Source / preserved snapshot |
 |---|---|
-| Flight records | BTS reporting-carrier On-Time Performance monthly archives. The acquisition script records source URLs and hashes. Twelve-ZIP snapshot: https://drive.google.com/drive/folders/1HkuzpgTq6aFo6YNb4OZ8UYcbKEE06Nry |
+| Flight records | BTS reporting-carrier On-Time Performance monthly archives. Python constructs monthly archive URLs from a template; its manifest records ZIP filenames, byte counts, SHA-256 hashes and nationwide/kept row counts. Twelve-ZIP snapshot: https://drive.google.com/drive/folders/1HkuzpgTq6aFo6YNb4OZ8UYcbKEE06Nry |
 | Airports | https://github.com/davidmegginson/ourairports-data . Preserved airports.csv: https://drive.google.com/file/d/1svRd5_kQH2IHdMkgXNz33iQgFp7M4Q-M/view |
 | Weather | Open-Meteo historical weather API, ERA5 model. Preserved JSON responses and acquisition metadata: https://drive.google.com/drive/folders/132k5M9e2OSMiyXQVm881v1b-q6V7YFr8 |
 
